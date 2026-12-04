@@ -13,7 +13,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:title" content="[웹툰] 겨울방학 3주, 컴활 2급 끝!">
-<meta property="og:description" content="필기 1. 11.~1. 15. · 실기 1. 18.~1. 29. 매일 14~17시 J동 804호 | 필기 20명·실기 20명 | 수강료 무료">
+<meta property="og:description" content="필기 1. 11.~1. 15. · 실기 1. 18.~1. 29. 매일 14~17시 J동 804호 | 필기 20명·실기 20명 | 수강료 무료 | IU-나비 신청">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231D8A4E'/%3E%3Cpath d='M16 20h32M16 32h32M16 44h32M28 14v36' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -169,7 +169,9 @@ img{display:block;max-width:100%}
 
 /* 하단 고정 바 */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:9;display:flex;justify-content:center;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--white);border-top:3px solid var(--line)}
-.bar a{flex:1;max-width:420px;min-height:50px;display:flex;align-items:center;justify-content:center;border:3px solid var(--line);border-radius:12px;font-weight:900;font-size:15.5px;text-decoration:none;white-space:nowrap;background:var(--yellow)}
+.bar a{flex:1;max-width:260px;min-height:50px;display:flex;align-items:center;justify-content:center;border:3px solid var(--line);border-radius:12px;font-weight:900;font-size:15.5px;text-decoration:none;white-space:nowrap}
+.bar .d{background:var(--yellow)}
+.bar .i{background:var(--navy);color:#fff}
 .toast{position:fixed;left:50%;bottom:calc(90px + env(safe-area-inset-bottom,0px));z-index:20;max-width:calc(100% - 40px);padding:12px 18px;border-radius:12px;background:var(--line);color:#fff;font-size:15px;opacity:0;transform:translate(-50%,14px);transition:opacity .2s,transform .2s;pointer-events:none}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
@@ -278,23 +280,24 @@ img{display:block;max-width:100%}
     <div class="ti">
       <h3>필기 특강 <span class="dd" data-dd="2027-01-11"></span></h3>
       <p>2027. 1. 11.(월) ~ 1. 15.(금) · 매일 14:00~17:00<br>5일 15시간 · 컴퓨터 일반·스프레드시트 일반 이론 · 정원 20명</p>
-      <a class="btn y" data-go="2027-01-11" href="sms:01072037677">필기 신청하기<span class="hint">문자 010-7203-7677 · 과정명, 성함, 학번</span></a>
+      <a class="btn y" data-go="2027-01-11" href="https://navi.inje.ac.kr/program/E/ProgE0011S.aspx?&amp;yy=2026&amp;smt=2&amp;code=000000717&amp;dept=03474&amp;no=38&amp;mc=0059&amp;adm=A">필기 신청하기<span class="hint">IU-나비에서 신청</span></a>
     </div>
     <div class="ti s">
       <h3>실기 특강 <span class="dd" data-dd="2027-01-18"></span></h3>
       <p>2027. 1. 18.(월) ~ 1. 29.(금) · 매일 14:00~17:00<br>10일 30시간 · 엑셀 실습 중심 실기시험 대비 · 정원 20명</p>
-      <a class="btn n" data-go="2027-01-18" href="sms:01072037677">실기 신청하기<span class="hint">문자 010-7203-7677 · 과정명, 성함, 학번</span></a>
+      <a class="btn n" data-go="2027-01-18" href="https://navi.inje.ac.kr/program/E/ProgE0011S.aspx?&amp;yy=2026&amp;smt=2&amp;code=000000717&amp;dept=03474&amp;no=39&amp;mc=0059&amp;adm=A">실기 신청하기<span class="hint">IU-나비에서 신청</span></a>
     </div>
   </div>
   <div class="more">
-    <a class="btn w" href="tel:0553203744">전화 문의<span class="hint">055-320-3744</span></a>
+    <a class="btn w" href="sms:01072037677">문자로 접수<span class="hint">010-7203-7677</span></a>
     <button class="btn w" type="button" data-share>친구에게 공유<span class="hint">같이 들으면 더 든든해!</span></button>
   </div>
-  <p class="contact">장소 PRIME의생명공학관(J동) 804호 · 강사 한상웅<br>수강료 무료 · 대상 인제대학교 재학생, 졸업생 및 지역청년<br>문자 접수: "참가 희망(컴활 2급 필기 또는 실기), 성함, 학번" · 카카오톡 ID 7jobs<br>문의 늘빛관 1층 대학일자리플러스센터 <a href="tel:0553203744">055-320-3744</a></p>
+  <p class="contact">장소 PRIME의생명공학관(J동) 804호 · 강사 한상웅<br>수강료 무료 · 대상 인제대학교 재학생, 졸업생 및 지역청년<br>IU-나비 신청 또는 문자 접수: "참가 희망(컴활 2급 필기 또는 실기), 성함, 학번" · 카카오톡 ID 7jobs<br>문의 늘빛관 1층 대학일자리플러스센터 <a href="tel:0553203744">055-320-3744</a></p>
 </section>
 
 <nav class="bar" aria-label="빠른 신청">
-  <a href="#apply">컴활 2급 특강 신청하기</a>
+  <a class="d" data-go="2027-01-11" href="https://navi.inje.ac.kr/program/E/ProgE0011S.aspx?&amp;yy=2026&amp;smt=2&amp;code=000000717&amp;dept=03474&amp;no=38&amp;mc=0059&amp;adm=A">필기 신청하기</a>
+  <a class="i" data-go="2027-01-18" href="https://navi.inje.ac.kr/program/E/ProgE0011S.aspx?&amp;yy=2026&amp;smt=2&amp;code=000000717&amp;dept=03474&amp;no=39&amp;mc=0059&amp;adm=A">실기 신청하기</a>
 </nav>
 <div class="toast" role="status" aria-live="polite" data-toast></div>
 
@@ -308,7 +311,7 @@ img{display:block;max-width:100%}
   document.querySelectorAll('[data-go]').forEach(function(a){
     if(diff(a.dataset.go)<0){a.classList.add('closed');a.setAttribute('aria-disabled','true');a.removeAttribute('href');
       var h=a.querySelector('.hint');if(h)h.remove();
-      a.firstChild.textContent=a.firstChild.textContent.replace('신청하기','신청 종료');}
+      a.firstChild.textContent=a.firstChild.textContent.replace(/신청(하기)?/,'신청 종료');}
   });
 })();
 /* 컷 등장 */
